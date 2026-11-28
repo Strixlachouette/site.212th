@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
     </li>
     <li><span>🗂️ Documents Spécialisations ⌄</span>
       <div class="dropdown">
-        <a href="medic.html">Medic 212th</a>
+        <a href="medic.html">Compagnie Dolly</a>
         <a href="compagnie-fantome.html">Compagnie Fantôme</a>
         <a href="arc-rogue.html">ARC Rogue</a>
         <a href="escouade-7.html">Escouade-7</a>
