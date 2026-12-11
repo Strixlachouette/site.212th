@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", function () {
     </li>
     <li><span>🎓 Formation régimentaire ⌄</span>
       <div class="dropdown">
-        <a href="formation-parachutage.html">Formation Parachutage</a>
+        <a href="formation-saut-en-laat.html">Formation saut en LAAT</a>
         <a href="formation-membre-equipage.html">Formation membre équipage</a>
       </div>
     </li>
