@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <a href="arc-rogue.html">ARC Rogue</a>
         <a href="escouade-7.html">Escouade-7</a>
         <a href="escouade-parjai.html">Escouade Parjai</a>
-        <a href="ARF.html">ARF</a>
+        <a href="arf.html">ARF</a>
         <a href="jedi.html">Jedi</a>
       </div>
     </li>
